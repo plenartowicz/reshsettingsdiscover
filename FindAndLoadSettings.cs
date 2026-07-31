@@ -1,5 +1,6 @@
 ﻿using System;
 using JetBrains.Application.FileSystemTracker;
+using JetBrains.Application.Parts;
 using JetBrains.Application.Settings;
 using JetBrains.Application.Settings.Implementation;
 using JetBrains.Application.Settings.Storage.DefaultBody;
@@ -16,7 +17,7 @@ using JetBrains.Util.Logging;
 
 namespace ReshSettingsDiscover
 {
-    [SolutionComponent]
+    [SolutionComponent(Instantiation.ContainerAsyncPrimaryThread)]
     public class FindAndLoadSettings
     {
     #region Init
