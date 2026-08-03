@@ -1,6 +1,8 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
         <TargetFramework>net472</TargetFramework>
+        <!-- Single source of truth for the plugin/package version. build.ps1 reads this back from the built assembly. -->
+        <Version>2026.1.4.0</Version>
     </PropertyGroup>
     <ItemGroup>
       <None Remove=".gitignore" />
